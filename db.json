@@ -1,0 +1,113 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Ivan",
+      "email": "ivan.alonso@ids.com.mx"
+    }
+  ],
+  "alojamientos": [
+    {
+      "id": "1",
+      "tipo_alojamiento": "Habitacion en CDMX",
+      "descripcion": "Capacidad 1 persona-No se admiten visitantes-Al contar con un solo baño para tres habitaciones es muy complicado recibir visitantes y la interacción entre estos a cualquier hora provoca mucho ruido y molestia a cada habitación. Ruido de aviones. La habitación tiene microondas-frigobar-cafetera-televisor con sistema streaming de video-ventilador-toallas. Baño compartido por las otras dos habitaciones Airbnb de una persona que hay. No tiene cocina. No se puede mover los muebles.",
+      "ubicacion": "CDMX",
+      "precio": "543",
+      "tipo": "departamento",
+      "img": "https://a0.muscache.com/im/pictures/miso/Hosting-36775539/original/44d11a56-b430-411c-90ff-1b4c5f7fd549.jpeg?im_w=1200",
+      "url_ubicacion": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d240751.72292390143!2d-99.2836986561531!3d19.4326077!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85d1f9227f23a23b%3A0x86348f3484f275e5!2sCiudad%20de%20M%C3%A9xico%2C%20CDMX!5e0!3m2!1ses-419!2smx!4v1695792000000!5m2!1ses-419!2smx"
+    },
+    {
+      "id": "2",
+      "tipo_alojamiento": "Departamento en Juarez",
+      "descripcion": "Este espacio fue diseñado para brindarte todas las comodidades que necesitas para una estancia placentera. Disfruta de una pequeña y sala de estar, ideal para relajarte después de un día explorando la ciudad, y descansa plácidamente en una cama Queen size. Con cocineta integral completamente equipada, y baño privado. Roof garden con área de CoWork",
+      "ubicacion": "Juarez",
+      "precio": "1840",
+      "tipo": "departamento",
+      "img": "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6OTgzNjEwMjg4MDc1MTM0Mjg5/original/6530be09-e469-42eb-ad40-c24de66631e9.jpeg?im_w=1200",
+      "url_ubicacion": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d114947.38006830509!2d-106.5225131065406!3d31.696192131238495!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x86e75985e56d3969%3A0x6b7736e4b8504269!2sCiudad%20Ju%C3%A1rez%2C%20Chih.!5e0!3m2!1ses-419!2smx!4v1695792000001!5m2!1ses-419!2smx"
+    },
+    {
+      "id": "3",
+      "tipo_alojamiento": "Alojamiento entero: loft en Guadalajara, México",
+      "descripcion": "El edificio se ubica en Col. Monráz, una de las mejores zonas de la Ciudad.Se cuenta con un rooftop con vista panorámica y con alberca. En la planta baja encontrarás un área de coworking exclusiva para huespedes (sujeto a disponibilidad), ideal para viaje de negocios, cercano a los hospitales de mayor prestigio como Hospital San Javier, Terranova y Ángeles.Estamos a 500 mts del que será el nuevo Consulado Americano y a 10 min. de Andares, Gran Plaza, Midtown y Estadio 3 de Marzo",
+      "ubicacion": "Guadalajara",
+      "precio": "2794",
+      "tipo": "casa",
+      "img": "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6NzU0MzM3MzY2NTg5OTQ2OTkx/original/28749816-d5ae-46bc-90d2-89ff3982b223.jpeg?im_w=1200",
+      "url_ubicacion": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d238848.4770899017!2d-103.49392233267964!3d20.6737777!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8428b18cb50fd39b%3A0xd635658e469c8a0!2sGuadalajara%2C%20Jal.!5e0!3m2!1ses-419!2smx!4v1695792000002!5m2!1ses-419!2smx"
+    },
+    {
+      "id": "4",
+      "tipo_alojamiento": "Habitación en hotel en Guadalajara, México",
+      "descripcion": "El edificio se ubica en Col. Monráz, una de las mejores zonas de la Ciudad.Se cuenta con un rooftop con vista panorámica y con alberca. En la planta baja encontrarás un área de coworking exclusiva para huespedes (sujeto a disponibilidad), ideal para viaje de negocios, cercano a los hospitales de mayor prestigio como Hospital San Javier, Terranova y Ángeles.Estamos a 500 mts del que será el nuevo Consulado Americano y a 10 min. de Andares, Gran Plaza, Midtown y Estadio 3 de Marzo",
+      "ubicacion": "Guadalajara",
+      "precio": "2794",
+      "tipo": "hotel",
+      "img": "https://a0.muscache.com/im/pictures/miso/Hosting-1419010045491287518/original/92a16f5b-f484-4a5d-9fda-122b75a1cf4a.jpeg?im_w=1200",
+      "url_ubicacion": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d238848.4770899017!2d-103.49392233267964!3d20.6737777!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8428b18cb50fd39b%3A0xd635658e469c8a0!2sGuadalajara%2C%20Jal.!5e0!3m2!1ses-419!2smx!4v1695792000002!5m2!1ses-419!2smx"
+    },
+    {
+      "id": "5",
+      "tipo_alojamiento": "Alojamiento entero: vivienda rentada en Guadalajara, México",
+      "descripcion": "Disfruta de este nuevo y cómodo Departamento en una de las zonas más exclusivas de Guadalajara. Frente a la embajada nueva americana. A pasos de plazas comerciales y supermercados. Cercano a hospitales, escuelas y en un área muy segura.Disfruta de tu estancia en la alberca, rooftop 360, área de juegos infantiles y gimnasio.Con seguridad 24/7. Internet de alta velocidad y una vista increíble de toda la ciudad.",
+      "ubicacion": "Guadalajara",
+      "precio": "1991",
+      "tipo": "hotel",
+      "img": "https://a0.muscache.com/im/pictures/hosting/Hosting-1510330698261635962/original/df23f073-1d5f-47ed-9682-dddc70eb01c5.jpeg?im_w=1200",
+      "url_ubicacion": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d238848.4770899017!2d-103.49392233267964!3d20.6737777!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8428b18cb50fd39b%3A0xd635658e469c8a0!2sGuadalajara%2C%20Jal.!5e0!3m2!1ses-419!2smx!4v1695792000002!5m2!1ses-419!2smx"
+    },
+    {
+      "id": "6",
+      "tipo_alojamiento": "Departamento en acapulco",
+      "descripcion": "¡Te damos la bienvenida a tu escapada perfecta en la mejor ubicación de Acapulco! Este loft totalmente renovado, moderno y minimalista en el piso 10 ofrece impresionantes vistas al mar y acceso directo a la playa, lo que lo convierte en el refugio ideal para la relajación y la aventura",
+      "ubicacion": "Guerrero",
+      "precio": "2391",
+      "tipo": "departamento",
+      "img": "https://a0.muscache.com/im/pictures/hosting/Hosting-1484785092086724125/original/bf595441-eb0d-43f7-9c97-c8c4c6033fa8.jpeg?im_w=1200",
+      "url_ubicacion": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15324.96041075677!2d-99.88876483563965!3d16.85215774136696!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85caf7037f1b771d%3A0x762331522f7e025!2sAcapulco%20de%20Ju%C3%A1rez%2C%20Gro.!5e0!3m2!1ses-419!2smx!4v1695792000003!5m2!1ses-419!2smx"
+    },
+    {
+      "id": "7",
+      "tipo_alojamiento": "Condominio en Acapulco de Juárez",
+      "descripcion": "CON 2 ALBERCAS DISPONIBLES , PLAYA DISPONIBLE , VISTA INCREIBLE AL MAR DESDE TU BALCON, EN LA PLAYA RENTAN PALAPAS CON MESAS Y TIENE RESTAURANTE, CAMINANDO CUENTAS CON UN BAR, FARMACIAS Y RESTAURANTES YA ABIERTOS, SERA UN GUSTO RECIBIRLOS. ESTAMOS DE VUELTA!!!!!",
+      "ubicacion": "Juarez",
+      "precio": "4543",
+      "tipo": "casa",
+      "img": "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6NDcwOTM5Mjc=/original/4a1d7d39-4d15-42ee-900e-b50ab9131e61.jpeg?im_w=1200",
+      "url_ubicacion": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d114947.38006830509!2d-106.5225131065406!3d31.696192131238495!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x86e75985e56d3969%3A0x6b7736e4b8504269!2sCiudad%20Ju%C3%A1rez%2C%20Chih.!5e0!3m2!1ses-419!2smx!4v1695792000001!5m2!1ses-419!2smx"
+    },
+    {
+      "id": "8",
+      "tipo_alojamiento": "Habitación en hotel en Guadalajara",
+      "descripcion": "Cuenta con una excelente ubicación, terraza con area verde, casa inteligente.Utilizamos equipo y productos de limpieza verdes u orgánicos con el fin de ayudar un poco al medio ambiente.",
+      "ubicacion": "Guadalajara",
+      "precio": "3330",
+      "tipo": "hotel",
+      "img": "https://a0.muscache.com/im/pictures/miso/Hosting-45496679/original/9bf8af99-66a2-4f11-9ddf-00dee303da55.jpeg?im_w=1200",
+      "url_ubicacion": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d238848.4770899017!2d-103.49392233267964!3d20.6737777!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8428b18cb50fd39b%3A0xd635658e469c8a0!2sGuadalajara%2C%20Jal.!5e0!3m2!1ses-419!2smx!4v1695792000002!5m2!1ses-419!2smx"
+    },
+    {
+      "id": "9",
+      "tipo_alojamiento": "Habitación privada en Ciudad de México",
+      "descripcion": "Preciosa habitación, ubicada en un casa, dentro de un condominio horizontal con vigilancia a 20 minutos del centro de Coyoacán, a media hora de Ciudad Universitaria (UNAM) y a 30 minutos de Zona de hospitales (Tlalpan), a 10 minutos de la Terminal de autobuses Taxqueña.Cuenta con estacionamiento en la zona de visitas del condominio, afuera del mismo.",
+      "ubicacion": "CDMX",
+      "precio": "1915",
+      "tipo": "departamento",
+      "img": "https://a0.muscache.com/im/pictures/hosting/Hosting-1477241140956778017/original/febde67f-7b5d-4646-81af-6d0e6c418a91.jpeg?im_w=1200",
+      "url_ubicacion": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d240751.72292390143!2d-99.2836986561531!3d19.4326077!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85d1f9227f23a23b%3A0x86348f3484f275e5!2sCiudad%20de%20M%C3%A9xico%2C%20CDMX!5e0!3m2!1ses-419!2smx!4v1695792000000!5m2!1ses-419!2smx"
+    },
+    {
+      "id": "10",
+      "tipo_alojamiento": "Alojamiento entero: condominio en Acapulco",
+      "descripcion": "Magnifica vista panorámica de la bahía de Acapulco, localizado en el piso 25 de las Torres Gemelas Acapulco, con acceso a playa privada, área de albercas, vigilancia las 24 horas. Espacio cómodamente amueblado para 4 personas, cocineta integral, muebles de interior y exterior, TV plana de ultima generación, refrigerador, horno de microondas, tostador de pan, cafetera, cafetera de capsulas, secadora de pelo, plancha, toallas de alberca y baño incluidas.",
+      "ubicacion": "Guerrero",
+      "precio": "6459",
+      "tipo": "departamento",
+      "img": "https://a0.muscache.com/im/pictures/hosting/Hosting-1417010621333924647/original/7f5af359-ba8f-4a8b-b8b5-8b9c08e9d534.jpeg?im_w=1440",
+      "url_ubicacion": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15324.96041075677!2d-99.88876483563965!3d16.85215774136696!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85caf7037f1b771d%3A0x762331522f7e025!2sAcapulco%20de%20Ju%C3%A1rez%2C%20Gro.!5e0!3m2!1ses-419!2smx!4v1695792000003!5m2!1ses-419!2smx"
+    }
+  ],
+  "reservaciones": [
+  ]
+}
